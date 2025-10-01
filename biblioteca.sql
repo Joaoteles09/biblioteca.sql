@@ -2,6 +2,7 @@
 -- João Vitor Teles Bonardi RA:194341
 -- Rafael Roela Barbosa RA: 194578
  --Otávio Simões Santana
+  -- Victor Hoffman 
 -- =============================================
 -- ETAPA 1: CRIAÇÃO DO BANCO DE DADOS
 -- =============================================
